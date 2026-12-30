@@ -1,0 +1,84 @@
+{
+  "kit": {
+    "theme": "mono",
+    "accent": "ff39ff14"
+  },
+  "qlinkGroups": "columns",
+  "style": {
+    "background": "ff141416",
+    "accent": "ff39ff14",
+    "text": "ffe8e8e8",
+    "muted": "ff8a8a90"
+  },
+  "pages": [
+    {
+      "name": "MAIN",
+      "controls": [
+        {
+          "param": "Gain",
+          "widget": "knob"
+        },
+        {
+          "param": "Width",
+          "widget": "knob"
+        },
+        {
+          "param": "Channels",
+          "widget": "switch"
+        },
+        {
+          "param": "Zoom",
+          "widget": "knob"
+        },
+        {
+          "param": "Pan",
+          "widget": "knob"
+        },
+        {
+          "param": "Bass Freq",
+          "widget": "knob"
+        },
+        {
+          "param": "Phase L",
+          "widget": "switch"
+        },
+        {
+          "param": "Afterglow",
+          "widget": "knob"
+        },
+        {
+          "param": "Mute",
+          "widget": "switch"
+        },
+        {
+          "param": "Mono",
+          "widget": "switch"
+        },
+        {
+          "param": "Phase R",
+          "widget": "switch"
+        },
+        {
+          "param": "Auto Gain",
+          "widget": "switch"
+        },
+        {
+          "param": "Scope Only",
+          "widget": "switch"
+        },
+        {
+          "param": "Bass Mono",
+          "widget": "switch"
+        },
+        {
+          "param": "DC Filter",
+          "widget": "switch"
+        },
+        {
+          "param": "Colour",
+          "widget": "switch"
+        }
+      ]
+    }
+  ]
+}

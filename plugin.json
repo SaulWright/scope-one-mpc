@@ -1,0 +1,46 @@
+{
+  "name": "Scope One",
+  "manufacturer": "Sun of a Pitch",
+  "version": "1.0.1",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "S3i0",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Scope One",
+  "knobs": [
+    {
+      "parameter": 0,
+      "label": "Gain"
+    },
+    {
+      "parameter": 3,
+      "label": "Width"
+    },
+    {
+      "parameter": 6,
+      "label": "Bass Hz"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 2,
+      "label": "Pan"
+    },
+    {
+      "parameter": 5,
+      "label": "BassMono"
+    },
+    {
+      "parameter": 4,
+      "label": "Mono"
+    }
+  ],
+  "file32": "VST/scope-one-arm32.so",
+  "file64": "VST/scope-one-arm64.so",
+  "description": "Scope One: a stereo goniometer (phase scope) with correlation and level meters, plus stereo tools: gain and mute, pan, width and mono, bass mono, channel mode, polarity L/R, DC filter. Full-screen scope view.",
+  "author": "Sun of a Pitch",
+  "url": "",
+  "license": "Code MIT; artwork original; Sun of a Pitch logo by its owner"
+}
